@@ -11,7 +11,7 @@ const Contact = () => (
           Ready to <span className="text-[var(--color-accent)]">translate</span>.
         </h2>
         <p className="mt-1 max-w-[48ch] text-base text-[var(--color-muted)]">
-          Open to conversations about computational biology, AI and biomarkers in early-stage biotech.
+          If you're working on AI or biomarkers in early-stage biotech, I'd like to hear from you.
         </p>
       </div>
       <div className="flex shrink-0 flex-wrap gap-3">

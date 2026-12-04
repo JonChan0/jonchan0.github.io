@@ -7,7 +7,7 @@ const publications = [
     title: 'Biobank-scale plasma proteomics identifies novel biomarkers in hypertrophic cardiomyopathy',
     venue: 'Circulation: Genomic and Precision Medicine',
     role: 'First author',
-    summary: 'Large-scale blood protein analysis uncovering new biomarkers for an inherited heart disease.',
+    summary: 'We measured thousands of blood proteins and found new biomarkers for an inherited heart disease.',
     href: 'https://doi.org/10.1161/CIRCGEN.125.005325',
   },
   {
@@ -15,7 +15,7 @@ const publications = [
     title: 'Genotype-phenotype correlations identify phenotypic differences in sarcomere mutation-positive hypertrophic cardiomyopathy',
     venue: 'medRxiv (preprint)',
     role: 'First author',
-    summary: 'How the underlying genetic cause of an inherited heart disease shapes its severity.',
+    summary: 'The specific gene behind an inherited heart disease affects how severe it gets.',
     href: 'https://doi.org/10.64898/2026.07.28.26359171',
   },
   {
@@ -23,7 +23,7 @@ const publications = [
     title: 'H3K27M cooperates with ASCL1 to maintain progenitor states and drive gliomagenesis',
     venue: 'Nature Communications',
     role: 'Co-author',
-    summary: 'How a cancer-driving histone mutation keeps brain tumour cells in a stem-like state.',
+    summary: 'A histone mutation in childhood brain tumours keeps cancer cells stuck in a stem-like state.',
     href: 'https://doi.org/10.1038/s41467-026-78138-z',
   },
 ];

@@ -4,22 +4,22 @@ const interests = [
   {
     code: 'A1',
     title: 'Computational biology',
-    text: 'Making sense of complex biological data to guide early discovery.',
+    text: 'Using biological data to decide what is worth pursuing in early discovery.',
   },
   {
     code: 'A2',
     title: 'AI in biotech R&D',
-    text: 'Putting practical AI tools to work in early-stage drug development.',
+    text: 'AI tools that an early-stage R&D team would use every week.',
   },
   {
     code: 'B1',
     title: 'Biomarkers',
-    text: 'Blood-based markers that reveal disease risk and progression.',
+    text: 'Blood tests that show who is at risk and how disease is progressing.',
   },
   {
     code: 'B2',
     title: 'Preventive health',
-    text: 'Spotting disease earlier, before it becomes harder to treat.',
+    text: 'A weather forecast for your health, so you know your risk before symptoms start.',
   },
 ];
 

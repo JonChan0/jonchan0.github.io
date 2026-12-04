@@ -51,7 +51,8 @@ public/docs/           # CV PDF, headshot_crop.jpg (poster images kept but no lo
 - **CSS variables**: `--color-bg`, `--color-panel`, `--color-muted`, `--color-line`, `--color-accent` (orange `#FF5100`) in `index.css`
 - **Fonts**: Space Grotesk (headings), Inter (body, 18px base), Space Mono (labels)
 - **Mission**: Computational biology and AI for early-stage biotech / drug development, plus interest in biomarkers and preventive health
-- **Tone**: Keep copy high level and non-specific; avoid detailed methods or modelling jargon
+- **Tone**: Keep copy high level and non-specific; avoid detailed methods or modelling jargon. Run copy through the humanizer skill
+- **Preventive health framing**: "a weather forecast for your health"
 
 ## Key Constraints
 

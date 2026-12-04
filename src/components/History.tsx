@@ -2,28 +2,22 @@ import SectionHeader from './SectionHeader';
 
 const history = [
   {
-    dates: '2024 – now',
-    role: 'Computational Biologist (part-time)',
-    org: 'Dart Biosciences',
-    detail: 'Computational biology and applied AI at an early-stage biotech.',
-  },
-  {
     dates: '2022 – now',
     role: 'DPhil, Medical Sciences',
     org: 'University of Oxford',
-    detail: 'Human genetics and blood biomarkers in inherited heart disease.',
+    detail: 'Clarendon Scholar. Research on human genetics and blood biomarkers in inherited heart disease.',
   },
   {
     dates: '2023 – 2024',
     role: 'President',
     org: 'Oxford University Biotech Society',
-    detail: 'Led the society and launched its first hackathon, OxBioHack.',
+    detail: 'Ran the society and started OxBioHack, its first hackathon.',
   },
   {
     dates: '2018 – 2022',
     role: 'MBiochem, First Class',
     org: 'University of Oxford',
-    detail: 'Biochemistry, with master’s research in cancer functional genomics.',
+    detail: "Ranked 2nd of 97 in my year. Master's research in cancer functional genomics.",
   },
 ];
 
