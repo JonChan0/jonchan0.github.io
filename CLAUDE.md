@@ -46,7 +46,7 @@ public/docs/           # CV PDF, headshot_crop.jpg (poster images kept but no lo
 
 ## Design System
 
-- **Structure**: Compact single page modelled on beccajcarlson.com (tagline + small headshot, interest tiles, publication list, short dated history), max width `max-w-5xl`
+- **Structure**: Compact single page (tagline + small headshot, interest tiles, publication list, short dated history), max width `max-w-5xl`
 - **Theme**: Light, teenage-engineering-inspired: warm light grey background, white/grey panels, thin black borders, hardware-style "key" buttons, small mono labels
 - **CSS variables**: `--color-bg`, `--color-panel`, `--color-muted`, `--color-line`, `--color-accent` (orange `#FF5100`) in `index.css`
 - **Fonts**: Space Grotesk (headings), Inter (body, 18px base), Space Mono (labels)
