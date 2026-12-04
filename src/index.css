@@ -1,53 +1,35 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: 'Inter', sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
   --font-mono: 'Space Mono', 'JetBrains Mono', monospace;
-  --font-display: 'Inter', sans-serif;
-  
-  --color-bg: #e6e6e6;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+
+  --color-bg: #efefec;
   --color-surface: #ffffff;
-  --color-text: #000000;
+  --color-panel: #e2e2de;
+  --color-text: #111111;
+  --color-muted: #55554f;
+  --color-line: #c9c9c3;
   --color-accent: #ff5100;
-  --color-border: #000000;
-}
-
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 12px;
-  background: var(--color-bg);
-}
-
-::-webkit-scrollbar-thumb {
-  background: #000000;
-  border: 3px solid var(--color-bg);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-accent);
-}
-
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-
-.no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
 }
 
 body {
-  @apply antialiased text-black bg-[var(--color-bg)];
+  @apply antialiased;
+  background: var(--color-bg);
+  color: var(--color-text);
   font-family: var(--font-sans);
+  font-size: 1.125rem;
+  line-height: 1.65;
 }
 
-h1,h2,h3,h4,h5,h6 {
+h1, h2, h3, h4 {
   font-family: var(--font-display);
-  text-transform: uppercase;
   letter-spacing: -0.02em;
 }
 
@@ -55,31 +37,45 @@ h1,h2,h3,h4,h5,h6 {
   font-family: var(--font-mono);
 }
 
-.section-container {
-  @apply min-h-screen h-[100dvh] w-full snap-start flex flex-col relative overflow-hidden;
+/* Shared page column */
+.shell {
+  @apply mx-auto w-full max-w-5xl px-5 sm:px-8;
 }
 
-/* Utilities for Industrial Look */
-.border-thick {
-  border: 2px solid black;
+/* Small mono label, e.g. "01 / Work" */
+.label {
+  @apply font-mono text-sm uppercase tracking-[0.14em] text-[var(--color-muted)];
 }
 
+/* Animated underline link */
+.ulink {
+  background-image: linear-gradient(var(--color-accent), var(--color-accent));
+  background-size: 0 2px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.2s ease, color 0.2s ease;
+}
+.ulink:hover {
+  background-size: 100% 2px;
+}
+
+/* Hardware-style keys */
+.key {
+  @apply inline-flex items-center gap-2 rounded-md border border-black/80 bg-[var(--color-surface)] px-4 py-2 font-mono text-sm font-bold uppercase tracking-wider text-black transition-all;
+  box-shadow: 0 2px 0 0 #111;
+}
+.key:hover {
+  transform: translateY(2px);
+  box-shadow: 0 0 0 0 #111;
+}
+.key-accent {
+  @apply bg-[var(--color-accent)] text-black;
+}
+
+/* Faint measurement grid */
 .grid-bg {
   background-image:
-    linear-gradient(to right, #ccc 1px, transparent 1px),
-    linear-gradient(to bottom, #ccc 1px, transparent 1px);
-  background-size: 40px 40px;
-}
-
-.dot-grid {
-  background-image: radial-gradient(#000 1px, transparent 1px);
-  background-size: 20px 20px;
-}
-
-.btn-industrial {
-  @apply px-6 py-3 bg-black text-white font-mono uppercase text-sm font-bold hover:bg-[var(--color-accent)] transition-colors duration-0;
-}
-
-.panel-industrial {
-  @apply bg-white border-2 border-black p-6 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)];
+    linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
 }
