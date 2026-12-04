@@ -1,6 +1,7 @@
 import Header from './components/Header';
 import Hero from './components/Hero';
-import Posters from './components/Posters';
+import Interests from './components/Interests';
+import Publications from './components/Publications';
 import Contact from './components/Contact';
 import History from './components/History';
 import Footer from './components/Footer';
@@ -11,7 +12,8 @@ function App() {
       <Header />
       <main>
         <Hero />
-        <Posters />
+        <Interests />
+        <Publications />
         <Contact />
         <History />
       </main>

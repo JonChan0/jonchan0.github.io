@@ -5,13 +5,13 @@ const Contact = () => (
     <div className="grid-bg flex flex-col gap-5 rounded-xl border border-black bg-[var(--color-panel)] p-6 md:flex-row md:items-center md:justify-between md:p-8">
       <div>
         <p className="label flex items-center gap-2">
-          <span className="font-mono text-[var(--color-accent)]">02</span> Contact
+          <span className="font-mono text-[var(--color-accent)]">03</span> Contact
         </p>
         <h2 className="mt-2 text-2xl font-semibold md:text-3xl">
           Ready to <span className="text-[var(--color-accent)]">translate</span>.
         </h2>
         <p className="mt-1 max-w-[48ch] text-base text-[var(--color-muted)]">
-          Open to conversations about computational biology and applied AI in early-stage drug development.
+          Open to conversations about computational biology, AI and biomarkers in early-stage biotech.
         </p>
       </div>
       <div className="flex shrink-0 flex-wrap gap-3">

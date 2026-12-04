@@ -5,31 +5,31 @@ const history = [
     dates: '2024 – now',
     role: 'Computational Biologist (part-time)',
     org: 'Dart Biosciences',
-    detail: 'Single-cell multi-omics, model benchmarking and in silico design of regulatory elements for targeted gene delivery.',
+    detail: 'Computational biology and applied AI at an early-stage biotech.',
   },
   {
     dates: '2022 – now',
     role: 'DPhil, Medical Sciences',
     org: 'University of Oxford',
-    detail: 'Risk prediction for hypertrophic cardiomyopathy from genomic, proteomic, clinical and imaging data (UK Biobank, All of Us, HCM Registry).',
+    detail: 'Human genetics and blood biomarkers in inherited heart disease.',
   },
   {
     dates: '2023 – 2024',
     role: 'President',
     org: 'Oxford University Biotech Society',
-    detail: 'Led a team of 11 and launched the inaugural OxBioHack hackathon.',
+    detail: 'Led the society and launched its first hackathon, OxBioHack.',
   },
   {
     dates: '2018 – 2022',
     role: 'MBiochem, First Class',
     org: 'University of Oxford',
-    detail: 'Master’s research: genome-wide CRISPR knockout screening for therapeutic targets in paediatric glioma.',
+    detail: 'Biochemistry, with master’s research in cancer functional genomics.',
   },
 ];
 
 const History = () => (
   <section id="history" className="shell py-10 md:py-14">
-    <SectionHeader index="03" title="History" />
+    <SectionHeader index="04" title="History" />
     <ol>
       {history.map((item) => (
         <li

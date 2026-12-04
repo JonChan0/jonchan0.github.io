@@ -10,15 +10,15 @@ const Hero = () => (
       className="flex flex-col-reverse gap-8 md:flex-row md:items-start md:gap-12"
     >
       <div className="flex-1">
-        <p className="label mb-4">DPhil, University of Oxford / Computational Biologist</p>
+        <p className="label mb-4">Computational Biologist / DPhil, University of Oxford</p>
         <h1 className="max-w-[20ch] text-4xl font-semibold leading-[1.05] md:text-6xl">
           Computational biology and AI for{' '}
           <span className="text-[var(--color-accent)]">early-stage biotech</span>.
         </h1>
         <p className="mt-6 max-w-[58ch] text-lg text-[var(--color-muted)] md:text-xl">
-          I turn human genetic, multi-omic and clinical data into decisions about what to build and test next.
-          At Oxford I model disease risk from population-scale genetics and proteomics; at an early-stage biotech
-          I benchmark and prototype AI models for single-cell data and in silico design.
+          I work where computational biology meets AI, helping early-stage biotech teams turn complex biological
+          data into clear decisions. I'm also drawn to preventive health: finding biomarkers that flag disease
+          early, while there is still time to act.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="/docs/CV_JonathanChan.pdf" target="_blank" rel="noopener noreferrer" className="key key-accent">

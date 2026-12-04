@@ -1,8 +1,8 @@
 import { socialLinks } from '../links';
 
 const navLinks = [
-  { name: 'Work', href: '#work' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Interests', href: '#interests' },
+  { name: 'Papers', href: '#publications' },
   { name: 'History', href: '#history' },
 ];
 
@@ -15,7 +15,7 @@ const Header = () => (
       </a>
 
       <div className="flex items-center gap-5 sm:gap-8">
-        <nav className="flex gap-3 font-mono text-xs uppercase tracking-wider sm:gap-6 sm:text-sm" aria-label="Primary">
+        <nav className="hidden gap-6 font-mono text-sm uppercase tracking-wider sm:flex" aria-label="Primary">
           {navLinks.map((link) => (
             <a key={link.href} href={link.href} className="ulink">
               {link.name}
