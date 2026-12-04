@@ -1,90 +1,53 @@
 import { motion } from 'framer-motion';
-import { ArrowDown } from 'lucide-react';
+import { FileText, Mail } from 'lucide-react';
 
-const Hero = () => {
-  return (
-    <section className="section-container relative flex items-center justify-center bg-[var(--color-bg)] text-black">
-      {/* Grid Lines */}
-      <div className="absolute inset-0 grid-bg opacity-30 pointer-events-none"></div>
-
-      {/* Decorative Side Elements */}
-      <div className="hidden lg:block absolute left-8 top-1/2 -translate-y-1/2 font-mono text-[10px] text-slate-400 rotate-180" style={{ writingMode: 'vertical-rl' }}>
-        SYSTEM_READY // INITIALIZING_SEQUENCE_01
-      </div>
-      <div className="hidden lg:block absolute right-8 top-1/2 -translate-y-1/2 w-1 h-32 bg-slate-300"></div>
-
-      <div className="relative z-10 max-w-7xl mx-auto w-full px-4 md:px-8">
-        <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-
-          {/* Left: Text Content - Technical Layout */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="flex-1"
-          >
-            <div className="mb-8 flex items-center gap-6">
-              <span className="px-5 py-2 border-2 border-black text-sm font-mono font-bold bg-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] uppercase">
-                Candidate: Ph.D
-              </span>
-              <span className="h-px bg-black w-24"></span>
-              <span className="text-sm font-mono text-slate-500 uppercase tracking-widest">Module: Intro</span>
-            </div>
-
-            <div className="border-l-[6px] border-[var(--color-accent)] pl-8 py-4 bg-white/50 backdrop-blur-sm mb-10 max-w-2xl">
-              <p className="font-mono text-base md:text-lg leading-relaxed text-slate-800">
-                [OBJECTIVE]: Advance therapeutic development via population-scale genetics and multi-omics.
-                [STATUS]: Building...
-              </p>
-            </div>
-          </motion.div>
-
-          {/* Right: Technical Visual / Image */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-            className="relative"
-          >
-            <div className="relative z-10 p-2 bg-white border-2 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
-              <div className="absolute top-0 left-0 w-full h-[1px] bg-slate-200"></div>
-              <div className="flex justify-between items-center px-2 py-1 border-b border-black mb-2 bg-slate-100">
-                <span className="font-mono text-[10px] uppercase">IMG_REF_09625.JPG</span>
-                <div className="flex gap-1">
-                  <div className="w-2 h-2 rounded-full bg-red-500 border border-black"></div>
-                  <div className="w-2 h-2 rounded-full bg-yellow-400 border border-black"></div>
-                  <div className="w-2 h-2 rounded-full bg-green-500 border border-black"></div>
-                </div>
-              </div>
-              <img
-                src="/docs/SRP_Symposium-09625.jpg"
-                alt="Jonathan H Chan"
-                className="w-[280px] md:w-[320px] h-auto object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-500"
-              />
-              <div className="mt-2 flex justify-between font-mono text-[10px] text-slate-500">
-                <span>Res: 1024x1024</span>
-                <span>Size: 1.4MB</span>
-              </div>
-            </div>
-
-            {/* Background Pattern behind image */}
-            <div className="absolute -z-10 top-6 -right-6 w-full h-full border-2 border-dashed border-slate-400"></div>
-          </motion.div>
-
+const Hero = () => (
+  <section id="top" className="shell pt-10 pb-8 md:pt-16 md:pb-10">
+    <motion.div
+      initial={{ opacity: 0, y: 12 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="flex flex-col-reverse gap-8 md:flex-row md:items-start md:gap-12"
+    >
+      <div className="flex-1">
+        <p className="label mb-4">Computational Biologist / DPhil, University of Oxford</p>
+        <h1 className="max-w-[20ch] text-4xl font-semibold leading-[1.05] md:text-6xl">
+          Computational biology and AI for{' '}
+          <span className="text-[var(--color-accent)]">early-stage biotech</span>.
+        </h1>
+        <p className="mt-6 max-w-[58ch] text-lg text-[var(--color-muted)] md:text-xl">
+          I'm a computational biologist finishing my DPhil at Oxford. I work on computational platforms for finding new
+          therapeutics, and on using BioAI tools to speed up early discovery. Longer term, I'm building towards a
+          weather forecast for your health: a read on your risk well before you get ill.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a href="/docs/CV_JonathanChan.pdf" target="_blank" rel="noopener noreferrer" className="key key-accent">
+            <FileText size={16} /> CV
+          </a>
+          <a href="mailto:jonathan.chan0@protonmail.com" className="key">
+            <Mail size={16} /> Email
+          </a>
         </div>
       </div>
 
-      <motion.div
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2"
-        animate={{ y: [0, 5, 0] }}
-        transition={{ repeat: Infinity, duration: 1.5, ease: "linear" }}
-      >
-        <span className="font-mono text-[10px] uppercase tracking-widest">Scroll</span>
-        <ArrowDown className="text-black" size={24} strokeWidth={1} />
-      </motion.div>
-    </section>
-  );
-};
+      <div className="shrink-0 self-start">
+        <div className="rounded-xl border border-black/80 bg-[var(--color-surface)] p-2">
+          <img
+            src="/docs/headshot_crop.jpg"
+            alt="Jonathan H Chan presenting at a research symposium"
+            className="h-56 w-44 rounded-lg object-cover md:h-72 md:w-56"
+          />
+          <div className="mt-2 flex items-center justify-between px-1 font-mono text-xs uppercase text-[var(--color-muted)]">
+            <span>JHC</span>
+            <span className="flex items-center gap-1.5">
+              <span className="h-2 w-2 rounded-full bg-[var(--color-accent)]" aria-hidden="true" />
+              Oxford, UK
+            </span>
+          </div>
+        </div>
+      </div>
+    </motion.div>
+  </section>
+);
 
 export default Hero;
