@@ -16,9 +16,9 @@ const Hero = () => (
           <span className="text-[var(--color-accent)]">early-stage biotech</span>.
         </h1>
         <p className="mt-6 max-w-[58ch] text-lg text-[var(--color-muted)] md:text-xl">
-          I'm a computational biologist finishing my DPhil at Oxford. I'm most interested in how AI can help
-          early-stage biotechs decide what to build and test next. Longer term, I want to help build a weather
-          forecast for your health: a read on your risk well before you get ill.
+          I'm a computational biologist finishing my DPhil at Oxford. I work on computational platforms for finding new
+          therapeutics, and on using BioAI tools to speed up early discovery. Longer term, I'm building towards a
+          weather forecast for your health: a read on your risk well before you get ill.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="/docs/CV_JonathanChan.pdf" target="_blank" rel="noopener noreferrer" className="key key-accent">

@@ -4,17 +4,17 @@ const interests = [
   {
     code: 'A1',
     title: 'Computational biology',
-    text: 'Using biological data to decide what is worth pursuing in early discovery.',
+    text: 'Building computational platforms that make it easier to find new therapeutics.',
   },
   {
     code: 'A2',
-    title: 'AI in biotech R&D',
-    text: 'AI tools that an early-stage R&D team would use every week.',
+    title: 'BioAI for discovery',
+    text: 'Using BioAI tools to speed up early-stage drug discovery.',
   },
   {
     code: 'B1',
     title: 'Biomarkers',
-    text: 'Blood tests that show who is at risk and how disease is progressing.',
+    text: 'Molecular, imaging or clinical measures that show who is at risk and how disease is progressing.',
   },
   {
     code: 'B2',
